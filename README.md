@@ -14,7 +14,9 @@ L’obiettivo è ricostruire le parti mancanti di un’immagine usando reti legg
 ---
 
 ##  Struttura del progetto
-- `data/` → dataset e generatori di maschere  
+- `data/` →  generatori di maschere  
+- `Places/` dataset con train val e test, link = https://drive.google.com/drive/folders/1LoFAnoiKQycGSQTCqxKNtcHvT9-oqk-8?usp=share_link
+- `Coco/` dataset , link = https://drive.google.com/drive/folders/15IJDl0s3VtO-duwrNnbhVli06pnjzlMf?usp=share_link
 - `network/` → modelli (PEPSINet, PConvUNet, Discriminator) e funzioni di loss  
 - `train/` → notebook di training (baseline, PEPSI++, PConv)  
 - `eval/` → valutazione quantitativa  

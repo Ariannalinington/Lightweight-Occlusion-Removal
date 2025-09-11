@@ -17,10 +17,10 @@ L’obiettivo è ricostruire le parti mancanti di un’immagine usando reti legg
 - `data/` → dataset e generatori di maschere  
 - `network/` → modelli (PEPSINet, PConvUNet, Discriminator) e funzioni di loss  
 - `train/` → notebook di training (baseline, PEPSI++, PConv)  
-- `run_eval.ipynb` → valutazione quantitativa  
-- `test.ipynb/` → inferenza su dataset senza ground truth  
+- `eval/` → valutazione quantitativa  
+- `test.ipynb` → inferenza su dataset senza ground truth  
 - `results/` → output salvati   
-
+- `losses.ipynb` per provare diverse combinazioni di loss
 ---
 
 ##  Come usarlo
